@@ -12,10 +12,17 @@ The version-controlled handbook is the canonical documentation. This wiki is an 
 | Voice, dictation and read-aloud | [Voice guide](https://rhigo.github.io/Polaris-docs/voice.html) |
 | Temporary chat and retention | [Privacy guide](https://rhigo.github.io/Polaris-docs/privacy.html) |
 | Personal API keys and automation | [API guide](https://rhigo.github.io/Polaris-docs/api.html) |
+| Streamed charts and tables | [Data guide](https://rhigo.github.io/Polaris-docs/rich-data.html) |
+| Scheduled reminder inbox | [Reminder guide](https://rhigo.github.io/Polaris-docs/reminders.html) |
+| Versioned text workflows | [Workflow guide](https://rhigo.github.io/Polaris-docs/workflows.html) |
+| Provider credential expiry | [Configuration and dispatch limits](https://rhigo.github.io/Polaris-docs/provider-credentials.html) |
 | Saved Pal text tasks | [Task guide](https://rhigo.github.io/Polaris-docs/pal-tasks.html) |
 | Image generation and edits | [Image guide](https://rhigo.github.io/Polaris-docs/images.html) |
 | Files attached to chat | [Attachment guide](https://rhigo.github.io/Polaris-docs/attachments.html) |
 | Isolated code execution | [Execution guide](https://rhigo.github.io/Polaris-docs/execution-isolation.html) |
+| Install Polaris | [Installable app guide](https://rhigo.github.io/Polaris-docs/pwa.html) |
+| Search and history | [History guide](https://rhigo.github.io/Polaris-docs/conversation-history.html) |
+| Browser workspace | [Browser guide](https://rhigo.github.io/Polaris-docs/computer-workspace.html) |
 | Using Polaris | [User guide](https://github.com/Rhigo/Polaris-docs/blob/main/docs/handbook/guide.md) |
 | Setting up development | [Development setup](https://github.com/Rhigo/Polaris-docs/blob/main/docs/handbook/development.md) |
 | How the application fits together | [Architecture](https://github.com/Rhigo/Polaris-docs/blob/main/docs/handbook/architecture.md) |
